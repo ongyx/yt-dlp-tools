@@ -1,0 +1,10 @@
+[project]
+name = "yt-dlp-tools"
+version = "0.1.0"
+description = "Various scripts for managing local libraries downloaded with yt-dlp."
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "mutagen>=1.47.0",
+    "yt-dlp>=2026.6.9",
+]
